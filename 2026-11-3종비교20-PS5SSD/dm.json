@@ -1,0 +1,29 @@
+{
+ "dm_keyword": "SSD",
+ "blog_url": "https://blog.naver.com/juntttt/224495967982",
+ "dm_note": "소니는 조건을 맞춰도 모든 SSD의 작동을 보장하진 않아요. 방열판 크기까지 맞춰 보세요. 삼성은 쿠팡에서 1TB 옵션을 눌러야 533,000원이에요",
+ "manychat_media": [],
+ "products": [
+  {
+   "tag": "A",
+   "brand": "WD",
+   "price": "409,740원",
+   "for": "방열판 달린 걸 값 낮게",
+   "link": "https://link.coupang.com/a/i55RorC7bM"
+  },
+  {
+   "tag": "B",
+   "brand": "삼성",
+   "price": "533,000원",
+   "for": "방열판 일체형이 마음 편하다면",
+   "link": "https://link.coupang.com/a/i55Rov6KbY"
+  },
+  {
+   "tag": "C",
+   "brand": "SK하이닉스",
+   "price": "449,750원",
+   "for": "후기 많은 쪽이 좋다면",
+   "link": "https://link.coupang.com/a/i55RoBmeLQ"
+  }
+ ]
+}
