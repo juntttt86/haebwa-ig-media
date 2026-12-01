@@ -1,0 +1,29 @@
+{
+ "dm_keyword": "전자레인지",
+ "blog_url": "https://blog.naver.com/juntttt/224483471711",
+ "dm_note": "멀티탭보다 벽 콘센트 연결을 권장한다는 안내가 마이디어 상세에 있어요. 놓을 자리 크기도 꼭 재 보세요",
+ "manychat_media": [],
+ "products": [
+  {
+   "tag": "A",
+   "brand": "쿠쿠",
+   "price": "54,100원",
+   "for": "가장 단순하게, 싸게, 이름 아는 브랜드로",
+   "link": "https://link.coupang.com/a/i7KGZu726u"
+  },
+  {
+   "tag": "B",
+   "brand": "마이디어",
+   "price": "68,900원",
+   "for": "시간을 숫자로 보면서, 쿠팡 보증까지",
+   "link": "https://link.coupang.com/a/i7KGZAjgmi"
+  },
+  {
+   "tag": "C",
+   "brand": "매직쉐프",
+   "price": "139,000원",
+   "for": "회전판 없이 청소 편하게",
+   "link": "https://link.coupang.com/a/iNznY1tUPI"
+  }
+ ]
+}
